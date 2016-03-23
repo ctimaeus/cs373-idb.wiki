@@ -1,4 +1,3 @@
-# About
 Documentation for the API exposed to the internet at large.
 
 **NOTE: All endpoints respond only to GET requests**
