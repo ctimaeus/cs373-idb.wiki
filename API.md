@@ -33,6 +33,9 @@ TODO: ordering
 ### /api/ingredient/
 * Returns a json object containing an array of objects that contain ingredient names and ids
 
+### /api/ingredient/*\<id>*
+* Returns a json object containing all data on the specified ingredient
+
 ### /api/ingredient/*\<id>*/name/
 * Get the name of an ingredient by id
 
