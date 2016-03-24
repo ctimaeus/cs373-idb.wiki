@@ -30,9 +30,12 @@ TODO: more
 yUML is a simple to use UML diagram creation tool.
 
 ## [The Cocktail DB](http://www.thecocktaildb.com/)
-The Cocktail Database where much of our data comes from
+The Cocktail Database where much of our data comes from.
 
 The file `DBScraper.py` in the Mixopedia repository hits this API. It first gets a list of all of the cocktails available from The Cocktail Database, then requests the information for all available cocktails, and stores the results in a pickle file, `cocktails.pkl`. The scraper then retrieves images from the web for each cocktail and ingredient, and saves them to the corresponding `/static/images` directory. 
+
+## [Pydoc](http://pydoc.org/)
+Pydoc is a tool that automatically creates neat documentation by utilizing docstrings in the Python code.
 
 ---
 
