@@ -2,7 +2,10 @@ These are the tools that we have used throughout this project. Some are language
 
 # General
 ## [Sublime](https://www.sublimetext.com/3)
-Sublime, a text editor similar to Atom, is used by developers to edit code. Sublime Text has many extensions that can be used by developers to help with the developing process. 
+Sublime is a closed-source text editor built with the C++ programing language, and is primarily used by developers to edit code. Sublime Text has many extensions that can be used by developers to help with the developing process. A trial version is available in perpetuity for free, but every once in a while it will ask you to buy a license. A full license is $70, and lasts for life.
+
+## [Atom](https://atom.io/)
+Atom is a text editor created by GitHub to be similar to Sublime. The main differences between Atom and Sublime are that Atom is written primarily in Javascript, and it is open source. Atom also has a package manager built in to the editor, as apposed to Sublime, which does not have the package manager built in (but can be added manually).
 
 ## [Terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X))
 The Terminal, included by Apple in the OS X operating system, is a unix-based terminal emulator that provides a developer access to the operating system with a command line interface. For example, the terminal can be used to execute a script that runs a local server, which is helpful when developing. The terminal can also be used to control the git repository. 
@@ -28,6 +31,8 @@ yUML is a simple to use UML diagram creation tool.
 
 ## [The Cocktail DB](http://www.thecocktaildb.com/)
 The Cocktail Database where much of our data comes from
+
+The file `DBScraper.py` in the Mixopedia repository hits this API. It first gets a list of all of the cocktails available from The Cocktail Database, then requests the information for all available cocktails, and stores the results in a pickle file, `cocktails.pkl`. The scraper then retrieves images from the web for each cocktail and ingredient, and saves them to the corresponding `/static/images` directory. 
 
 ---
 
@@ -56,7 +61,16 @@ Overall, AngularJS allows HTML to be dynamic with just a few easy changes to the
 # Back End
 
 ## [Flask](http://flask.pocoo.org/)
-Back end python framework. Has a web server for development. Handles routing of HTTP requests (both for browsers and API users). TODO: probably more here
+Flask is a backend python micro framework. It abstracts HTTP code to make writing software for the web simple to use. Flask comes with a web server that is excellent for quick development purposes, but urges users to use a more robust web server, such as Apache or Nginx, for production purposes. The Flask app listens on a defined port (5000 for development, 80 for production), and allows developers to define routes for their site.
+
+Example:
+```
+@app.route('/cocktails/<int:id>')
+def cocktails(id):
+    return render_template('index.html', cocktail_id=id)
+```
+This defines the route `http://mixopedia.me/cocktails/<id>`, and tells flask to render the `index.html` template and pass in the specified `id` for the variable `cocktail_id` in the template. The template is then returned to the requester.
+
 
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
 TODO (Chris)
