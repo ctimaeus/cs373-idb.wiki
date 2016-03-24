@@ -8,7 +8,7 @@ Sublime, a text editor similar to Atom, is used by developers to edit code. Subl
 Terminal, included by Apple in the OS X operating system, is a unix-based terminal emulator that provides a developer access to the operating system with a command line interface. For example, terminal can be used to execute a script that runs a local server, which is helpful when developing. Terminal can also be used to control the git repository. 
 
 ## [iTerm2](https://www.iterm2.com/)
-Alternative to OS X's built in Terminal application.
+iTerm2, an alternative to OS X's built in Terminal application, provides a developer with another option for interacting with the operating system.
 
 ## [Travis CI](https://travis-ci.org/)
 Continuous integration tool that builds and tests the project with each commit. Helps to make sure that breaking changes are not made.
