@@ -2,7 +2,7 @@ These are the tools that we have used throughout this project. Some are language
 
 # General
 ## [Sublime](https://www.sublimetext.com/3)
-Text editor with extension support for developers.
+Sublime, a text editor similar to Atom, is used by developers to edit code. Sublime Text has many extensions that can be used by developers to help with the developing process. 
 
 ## [Terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X))
 Unix-based terminal running the bash shell.
