@@ -33,12 +33,12 @@ The Cocktail Database where much of our data comes from
 
 # Front End
 ## [JQuery](https://jquery.com/)
-Javascript library for DOM manipulation.
+jQuery is a JavaScript library for DOM manipulation. It is used by developers to simplify JavaScript programming.
 
 ## [Bootstrap](http://getbootstrap.com/)
-Bootstrap is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
+Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. Bootstrap makes front-end web development easier and faster.
 
-We Used Bootstrap for styling and ensuring our design is responsive.
+Our application, Mixopedia, uses Bootstrap for styling and ensuring our design is responsive. Many of our pages were built from [Start Bootstrap](http://startbootstrap.com/) a free site that has templates and themes already designed. Using these templates allowed our developers to start with a basis, instead of trying to design from scratch.
 TODO (Brett and Dre)
 
 ## [AngularJS](https://angularjs.org/)
