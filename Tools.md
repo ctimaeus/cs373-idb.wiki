@@ -1,3 +1,58 @@
+These are the tools that we have used throughout this project. Some are languages, some are frameworks, and some are simply applications that made working easier. Everything we have used is free (gratis, not libre), and available to all.
+
+# General
+## [Sublime](https://www.sublimetext.com/3)
+Text editor with extension support for developers.
+
+## [Terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X))
+Unix-based terminal running the bash shell.
+
+## [iTerm2](https://www.iterm2.com/)
+Alternative to OS X's built in Terminal application.
+
+## [Travis CI](https://travis-ci.org/)
+Continuous integration tool that builds and tests the project with each commit. Helps to make sure that breaking changes are not made.
+
+## [GitHub](https://github.com/)
+Remote source code repository. Holds the source code for Mixopedia. Also houses the issue tracker and the Wiki that you are currently reading.
+
+## [Slack](https://slack.com/)
+Cross platform communication tool. Allows the team to communicate easily regardless of location. Integrates with GitHub and Travis CI so team members are notified when new commits are made, and the build status of those commits.
+
+## [Rackspace](https://www.rackspace.com/en-us)
+Hosting platform that Mixopedia lives on.
+TODO: more
+
+## [yUML](http://yuml.me/)
+Simple to use UML diagram creation tool.
+
+## [The Cocktail DB](http://www.thecocktaildb.com/)
+Cocktail database where much of our data comes from
+
+---
+
 # Front End
+## [JQuery](https://jquery.com/)
+Javascript library for DOM manipulation.
+
+## [Bootstrap](http://getbootstrap.com/)
+Bootstrap is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
+
+We Used Bootstrap for styling and ensuring our design is responsive.
+TODO (Brett and Dre)
+
+## [AngularJS](https://angularjs.org/)
+TODO: (Dre)
+
+---
 
 # Back End
+
+## [Flask](http://flask.pocoo.org/)
+Back end python framework. Has a web server for development. Handles routing of HTTP requests (both for browsers and API users). TODO: probably more here
+
+## [SQLAlchemy](http://www.sqlalchemy.org/)
+TODO (Chris)
+
+## [PostgreSQL](http://www.postgresql.org/)
+TODO (Chris)
