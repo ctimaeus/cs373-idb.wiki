@@ -14,20 +14,20 @@ iTerm2, an alternative to OS X's built in Terminal application, provides a devel
 Travis CI is a continuous integration tool that builds and tests the project with each commit. It helps to make sure that when changes are made the code does not break.
 
 ## [GitHub](https://github.com/)
-Remote source code repository. Holds the source code for Mixopedia. Also houses the issue tracker and the Wiki that you are currently reading.
+GitHub is a remote source code repository. It holds the source code for our application, Mixopedia. Github also houses the issue tracker and the Wiki that you are currently reading.
 
 ## [Slack](https://slack.com/)
-Cross platform communication tool. Allows the team to communicate easily regardless of location. Integrates with GitHub and Travis CI so team members are notified when new commits are made, and the build status of those commits.
+Slack is a cross platform communication tool. It allows the team to communicate easily regardless of location. Slack integrates with GitHub and Travis CI so team members are notified when new commits are made, and the build status of those commits.
 
 ## [Rackspace](https://www.rackspace.com/en-us)
-Hosting platform that Mixopedia lives on.
+Rackspace is a hosting platform that our application, Mixopedia, lives on.
 TODO: more
 
 ## [yUML](http://yuml.me/)
-Simple to use UML diagram creation tool.
+yUML is a simple to use UML diagram creation tool.
 
 ## [The Cocktail DB](http://www.thecocktaildb.com/)
-Cocktail database where much of our data comes from
+The Cocktail Database where much of our data comes from
 
 ---
 
