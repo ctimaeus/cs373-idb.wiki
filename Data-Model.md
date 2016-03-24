@@ -6,9 +6,9 @@ Conceptual model of Cocktail and Ingredient objects.
 Represents a cocktail - a completed alcoholic drink. 
 Attributes:
 * name: the name of the cocktail.
-* glass: the glass that the cocktail is meant to be served in. Not a hard requirement, simply a suggestion.
 * ingredients: a list of ingredients that the cocktail requires. Also includes the amount and unit for each ingredient.
 * recipe: a description of how to create the cocktail.
+* glass: the glass that the cocktail is meant to be served in. Not a hard requirement, simply a suggestion.
 * image: an image of the completed cocktail.
 
 # Ingredient
@@ -21,14 +21,14 @@ Attributes:
 
 ---
 # UML Models
-Graphical representations of data model
+Graphical representations of data model. Shows relationships and the cardinality of those relationships.
 
 ## Conceptual
-This is the conceptual model for the database. Note that it does not include the junction table.
+This is the conceptual model for the database. It is not what is implemented in PostgreSQL, but instead is how we conceptualize the model. Note that it does not include the junction table.
 
-TODO: add
+[[images/ConceptualUML.png]]
 
 # Relational
 This is the relational model for the database. This is how the data will *actually* be stored in PostgreSQL.
 
-TODO: add
+[[images/RelationalUML.png]]
