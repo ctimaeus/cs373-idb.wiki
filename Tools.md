@@ -11,7 +11,7 @@ Terminal, included by Apple in the OS X operating system, is a unix-based termin
 iTerm2, an alternative to OS X's built in Terminal application, provides a developer with another option for interacting with the operating system.
 
 ## [Travis CI](https://travis-ci.org/)
-Continuous integration tool that builds and tests the project with each commit. Helps to make sure that breaking changes are not made.
+Travis CI is a continuous integration tool that builds and tests the project with each commit. It helps to make sure that when changes are made the code does not break.
 
 ## [GitHub](https://github.com/)
 Remote source code repository. Holds the source code for Mixopedia. Also houses the issue tracker and the Wiki that you are currently reading.
