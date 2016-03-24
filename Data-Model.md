@@ -29,6 +29,6 @@ This is the conceptual model for the database. It is not what is implemented in 
 [[images/ConceptualUML.png]]
 
 # Relational
-This is the relational model for the database. This is how the data will *actually* be stored in PostgreSQL.
+This is the relational model for the database. This is how the data will *actually* be stored in PostgreSQL. The intermediary table is to allow for a many to many relationship between Cocktails and Ingredients. It also has columns for amount and unit - what would have been an attribute on a relationship conceptually.
 
 [[images/RelationalUML.png]]
