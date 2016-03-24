@@ -41,7 +41,11 @@ Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing
 Our application, Mixopedia, uses Bootstrap for styling and ensuring our design is responsive. Many of our pages were built from [Start Bootstrap](http://startbootstrap.com/) a free site that has templates and themes already designed. Using these templates allowed our developers to start with a basis, instead of trying to design from scratch. For phase 1, the splash page, cocktail details page, and ingredient details page were are based on templates from Start Bootstrap.
 
 ## [AngularJS](https://angularjs.org/)
-TODO: (Dre)
+AngularJS extends HTML to create a smarter client-side web application. AngularJS extends HTML's syntax to allow our application's components to be expressed clearly and succinctly. 
+
+It uses MV*, Model-View-Whatever. The Whatever allows the developer to create any kind of linking between the Model and the View. Model is the data and the database. View is what the user sees. AngularJS takes care of connecting the components. 
+
+AngularJS uses two-way binding, meaning if something in the Model is changed, it is reflected in the View instantaneously, and vice versa. It uses "scopes" to glue together the Model and the View and make these updates in one available for the other. 
 
 ---
 
