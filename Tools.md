@@ -56,6 +56,13 @@ AngularJS uses two-way binding, meaning if something in the Model is changed, it
 
 Overall, AngularJS allows HTML to be dynamic with just a few easy changes to the code. 
 
+## [Twitter API](https://dev.twitter.com/overview/documentation)
+The Twitter API gives websites the ability to embed a variety of Twitter-based functionality. It allows managers to have dynamically loaded Twitter feeds live on-site. 
+
+On our site, we currently have an embedded timeline of the official Mixopedia Twitter site. Additionally, each cocktail will eventually have a full timeline for every use of the hashtag of its name. 
+
+The API requires user authentication to use, and limits each user to 100 widgets they can create (each embedded timeline is its own widget). It utilizes a REST API.
+
 ---
 
 # Back End
