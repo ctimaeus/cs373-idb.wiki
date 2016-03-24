@@ -29,9 +29,6 @@ Sample result:
 }
 ```
 
-TODO: get id by name?
-TODO: less verbose for descriptions for now
-TODO: ordering
 ### `/api/cocktail/<id>/`
 * Returns a json object containing all data on the specified cocktail
 
