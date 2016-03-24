@@ -1,4 +1,4 @@
-# We are the Alcoholics! Welcome to the cs373-idb (AKA [Mixapedia](http://mixapedia.com)) wiki!
+# We are the Alcoholics! Welcome to the cs373-idb (AKA [Mixapedia](http://mixopedia.me)) wiki!
 
 ## Members:
 * Andrea Coldwell
