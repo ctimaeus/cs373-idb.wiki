@@ -38,8 +38,7 @@ jQuery is a JavaScript library for DOM manipulation. It is used by developers to
 ## [Bootstrap](http://getbootstrap.com/)
 Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. Bootstrap makes front-end web development easier and faster.
 
-Our application, Mixopedia, uses Bootstrap for styling and ensuring our design is responsive. Many of our pages were built from [Start Bootstrap](http://startbootstrap.com/) a free site that has templates and themes already designed. Using these templates allowed our developers to start with a basis, instead of trying to design from scratch.
-TODO (Brett and Dre)
+Our application, Mixopedia, uses Bootstrap for styling and ensuring our design is responsive. Many of our pages were built from [Start Bootstrap](http://startbootstrap.com/) a free site that has templates and themes already designed. Using these templates allowed our developers to start with a basis, instead of trying to design from scratch. For phase 1, the splash page, cocktail details page, and ingredient details page were are based on templates from Start Bootstrap.
 
 ## [AngularJS](https://angularjs.org/)
 TODO: (Dre)
