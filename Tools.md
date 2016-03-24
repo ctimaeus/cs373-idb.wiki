@@ -5,7 +5,7 @@ These are the tools that we have used throughout this project. Some are language
 Sublime, a text editor similar to Atom, is used by developers to edit code. Sublime Text has many extensions that can be used by developers to help with the developing process. 
 
 ## [Terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X))
-Unix-based terminal running the bash shell.
+Terminal, included by Apple in the OS X operating system, is a unix-based terminal emulator that provides a developer access to the operating system with a command line interface. For example, terminal can be used to execute a script that runs a local server, which is helpful when developing. Terminal can also be used to control the git repository. 
 
 ## [iTerm2](https://www.iterm2.com/)
 Alternative to OS X's built in Terminal application.
