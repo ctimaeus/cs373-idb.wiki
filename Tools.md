@@ -37,6 +37,15 @@ The file `DBScraper.py` in the Mixopedia repository hits this API. It first gets
 ## [Pydoc](http://pydoc.org/)
 Pydoc is a tool that automatically creates neat documentation by utilizing docstrings in the Python code.
 
+## [Stack Overflow](http://stackoverflow.com/)
+Stack Overflow is a community of programmers who help each other out by answering any questions one of them may have. It is frequently a boon for all projects, especially when the issues that arise are obscure.
+
+## [W3Schools](http://www.w3schools.com/)
+W3Schools is a site with tutorials and aid for HTML/CSS, Javascript, and any other website development tools. It was used in our project as a tutorial for Javascript, so that the front end could be made better than just a pretty static page.
+
+## [Start Bootstrap](http://startbootstrap.com/)
+Start Bootstrap has a plethora of bootstrap style templates for website programmers for free. Getting started from scratch is a tedious task, so finding free templates for attractive layouts online is helpful.
+
 ---
 
 # Front End
