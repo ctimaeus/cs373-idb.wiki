@@ -75,6 +75,8 @@ On our site, we currently have an embedded timeline of the official Mixopedia Tw
 
 The API requires user authentication to use, and limits each user to 100 widgets they can create (each embedded timeline is its own widget). It utilizes a REST API.
 
+For the embedded media, a widget was created that displays the results of the search "#drinkresponsibly" in the well set aside for it. Originally, there was going to be a timeline for the results of the search for the cocktail's name as a hashtag. For instance, the 'Mojito' cocktail page would have an embedded timeline for all Tweets that contain the hastag #Mojito. An 'issue' (it's really not a bug, but it's annoying) is the inability of a user to have dynamically made queries from the API. This is what prevented the timeline from being specifically for whatever cocktail you may be on at the time.
+
 ---
 
 # Back End
