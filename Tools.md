@@ -5,7 +5,7 @@ These are the tools that we have used throughout this project. Some are language
 Sublime is a closed-source text editor built with the C++ programing language, and is primarily used by developers to edit code. Sublime Text has many extensions that can be used by developers to help with the developing process. A trial version is available in perpetuity for free, but every once in a while it will ask you to buy a license. A full license is $70, and lasts for life.
 
 ## [Atom](https://atom.io/)
-Atom is a text editor created by GitHub to be similar to Sublime. The main differences between Atom and Sublime are that Atom is written primarily in Javascript, and it is open source. Atom also has a package manager built in to the editor, as apposed to Sublime, which does not have the package manager built in (but can be added manually).
+Atom is a text editor created by GitHub to be similar to Sublime. The main differences between Atom and Sublime are that Atom is written primarily in Javascript, and it is open source. Atom also has a package manager built in to the editor, as apposed to Sublime, which does not have the package manager built in (but can be added manually). One of the more useful packages is an automatic FTP/SFTP transfer mechanism.
 
 ## [Terminal](https://en.wikipedia.org/wiki/Terminal_(OS_X))
 The Terminal, included by Apple in the OS X operating system, is a unix-based terminal emulator that provides a developer access to the operating system with a command line interface. For example, the terminal can be used to execute a script that runs a local server, which is helpful when developing. The terminal can also be used to control the git repository. 
@@ -14,10 +14,10 @@ The Terminal, included by Apple in the OS X operating system, is a unix-based te
 iTerm2, an alternative to OS X's built in Terminal application, provides a developer with another option for interacting with the operating system.
 
 ## [Travis CI](https://travis-ci.org/)
-Travis CI is a continuous integration tool that builds and tests the project with each commit. It helps to make sure that when changes are made the code does not break.
+Travis CI is a continuous integration tool that builds and tests the project with each commit. It helps to make sure that when changes are made the code does not break. It's integrated with GitHub, so every commit gets run by the Travis local branch against the tests supplied. Additionally, it can be used alongside coverage tools to ensure your code is being tested to the fullest extent.
 
 ## [GitHub](https://github.com/)
-GitHub is a remote source code repository. It holds the source code for our application, Mixopedia. Github also houses the issue tracker and the Wiki that you are currently reading.
+GitHub is a remote source code repository. It holds the source code for our application, Mixopedia. Github also houses the issue tracker and the Wiki that you are currently reading. It's used alongside Travis CI to rigorously test our code against unit tests whenever a commit is made. 
 
 ## [Slack](https://slack.com/)
 Slack is a cross platform communication tool. It allows the team to communicate easily regardless of location. Slack integrates with GitHub and Travis CI so team members are notified when new commits are made, and the build status of those commits.
@@ -27,7 +27,7 @@ Rackspace is a hosting platform that our application, Mixopedia, lives on.
 TODO: more
 
 ## [yUML](http://yuml.me/)
-yUML is a simple to use UML diagram creation tool.
+yUML is a simple to use UML diagram creation tool. It lets a user model relations and relationships between classes in a program, allowing easier understanding for the abstract levels of the associations.
 
 ## [The Cocktail DB](http://www.thecocktaildb.com/)
 The Cocktail Database where much of our data comes from.
@@ -35,7 +35,7 @@ The Cocktail Database where much of our data comes from.
 The file `DBScraper.py` in the Mixopedia repository hits this API. It first gets a list of all of the cocktails available from The Cocktail Database, then requests the information for all available cocktails, and stores the results in a pickle file, `cocktails.pkl`. The scraper then retrieves images from the web for each cocktail and ingredient, and saves them to the corresponding `/static/images` directory. 
 
 ## [Pydoc](http://pydoc.org/)
-Pydoc is a tool that automatically creates neat documentation by utilizing docstrings in the Python code.
+Pydoc is a tool that automatically creates neat documentation by utilizing docstrings in the Python code. It makes the programmer's job easier by not having to deal with making expert-level documentation. It takes the docstrings, and produces an HTML page for the program.
 
 ## [Stack Overflow](http://stackoverflow.com/)
 Stack Overflow is a community of programmers who help each other out by answering any questions one of them may have. It is frequently a boon for all projects, especially when the issues that arise are obscure.
