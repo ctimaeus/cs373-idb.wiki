@@ -94,7 +94,11 @@ This defines the route `http://mixopedia.me/cocktails/<id>`, and tells flask to 
 
 
 ## [SQLAlchemy](http://www.sqlalchemy.org/)
-TODO (Chris)
+SQLAlchemy is a tool for Python users that allows them to obtain the power of SQL with the simplicity of Python. It provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language.
+
+SQLAlchemy is most famous for its object-relational mapper (ORM), an optional component that provides the data mapper pattern, where classes can be mapped to the database in open ended, multiple ways - allowing the object model and database schema to develop in a cleanly decoupled way from the beginning.
+
+At the moment, nothing is getting loaded or placed in the database, because that's a Phase 2 part.
 
 ## [PostgreSQL](http://www.postgresql.org/)
 TODO (Chris)
