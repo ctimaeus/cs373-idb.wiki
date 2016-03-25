@@ -101,4 +101,8 @@ SQLAlchemy is most famous for its object-relational mapper (ORM), an optional co
 At the moment, nothing is getting loaded or placed in the database, because that's a Phase 2 part.
 
 ## [PostgreSQL](http://www.postgresql.org/)
-TODO (Chris)
+PostgreSQL is an open-source object relational database system. It strongly conforms to the ANSI-SQL 2008 standard, has full support for FROM queries, and allows read-only and serializable transactions. It also supports multiple schemata per database. It is very customizable, as it can run stored procedures in over a dozen programming languages.
+
+The open-source license is very liberal; it "gives you the freedom to use, modify and distribute PostgreSQL in any form you like, open or closed source. Any modifications, enhancements, or changes you make are yours to do with as you please." (straight from their webpage).
+
+We haven't used it yet, because data storage is a Phase 2 goal.
