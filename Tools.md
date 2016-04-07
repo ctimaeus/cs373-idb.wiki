@@ -23,8 +23,70 @@ GitHub is a remote source code repository. It holds the source code for our appl
 Slack is a cross platform communication tool. It allows the team to communicate easily regardless of location. Slack integrates with GitHub and Travis CI so team members are notified when new commits are made, and the build status of those commits.
 
 ## [Rackspace](https://www.rackspace.com/en-us)
-Rackspace is a hosting platform that our application, Mixopedia, lives on.
-TODO: more
+Rackspace is a hosting platform on which our application, Mixopedia, lives.
+
+## [Docker/Carina]
+Docker is an open-source tool for deployment of applications in container infrastructure. Containers are virtualized environments that run on Linux without the need for a virtual machine hypervisor. Carina is one such container infrastructure currently in beta at Rackspace. Tutorials for creating applications of varying types in various environments differ significantly. Throughout the process of discovering what actually works, we found the following process and commands so very useful, that we would like to provide them here.
+
+We developed in OSX, for which one can easily start by installing [Docker Toolbox] (https://docs.docker.com/mac/step_one/). Open a docker QuickStart shell. Create and activate a virtual environment for the project.
+
+This is the one and only point for which a developer needs to interact with Carina directly. Create a cluster, download it's access files, and unzip them into a directory in your project directory, and load the cluster environment variables with the following:
+
+```bash
+source <cluster_directory>/docker.env
+```
+
+# optional - view docker's environment variables:
+env | grep DOCKER
+# build and push
+make docker-build && make docker-push
+
+# check build status (cntl-c to exit):
+docker-compose logs
+
+# shortcut:
+make docker-build && make docker-push && docker-compose logs
+
+# to check container status, get container id from:
+docker ps -a
+# and check it's logs with:
+docker logs <container_id>
+
+# run a manager command (init_db, at least is a must):
+# manager commands: init_db, load_pickled_data, drop_db
+docker-compose -f docker-compose-prod.yml run -d --rm --no-deps app python3 idb.py <command>
+
+# get the external ip:
+docker port idb_lb 80
+
+# create a new vm to run a seperate instance of the app:
+docker-machine create --driver virtualbox <machine_name>
+
+# to work locally with the vm:
+eval $(docker-machine env <machine_name>)
+
+# to push to remote ip (cluster):
+source <cluster_dir>/docker.env
+make docker-build && make docker-push
+docker port idb_lb 80
+
+# list machines:
+docker-machine ls
+# list containers:
+docker ps -a
+# list images:
+docker images
+
+# remove:
+docker-machine rm <machine_name>
+docker rm <container_id>
+docker rmi <image_name>
+
+# remove dangling images:
+docker rmi $(docker images -qf "dangling=true")
+# remove exited containers:
+docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs docker rm
+
 
 ## [yUML](http://yuml.me/)
 yUML is a simple to use UML diagram creation tool. It lets a user model relations and relationships between classes in a program, allowing easier understanding for the abstract levels of the associations.
