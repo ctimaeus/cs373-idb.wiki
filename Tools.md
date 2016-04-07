@@ -75,7 +75,9 @@ At any time you may list containers, including container_id's, with the followin
 docker ps -a
 ```
 ...and check it's logs with:
+```bash
 docker logs <container_id>
+```
 
 We advise against 'attaching' to a container at the moment due to far too many resulting unresponsive terminals. Instead we used a Flask app Manager and ran management commands by decorating python functions with ```@manager.command```.
 
