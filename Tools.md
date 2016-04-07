@@ -39,7 +39,7 @@ You may optionally view Docker's environment variables with:
 ```bash
 env | grep DOCKER
 ```
-This is a convenient way to orient one's self when working with multiple clusters or virtual machines.
+This is a convenient way to orient oneself when working with multiple clusters or virtual machines.
 
 We copied and adapted yml files from the example python_web_app in the repo linked in Rackspace's tutorial, and created a makefile (credit due to Kristine Domingo) to build and push Docker images.
 
