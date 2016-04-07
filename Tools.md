@@ -25,7 +25,7 @@ Slack is a cross platform communication tool. It allows the team to communicate 
 ## [Rackspace](https://www.rackspace.com/en-us)
 Rackspace is a hosting platform on which our application, Mixopedia, lives.
 
-## [Docker/Carina]
+## [Docker](https://www.docker.com/)/[Carina](https://getcarina.com/)
 Docker is an open-source tool for deployment of applications in container infrastructure. Containers are virtualized environments that run on Linux without the need for a virtual machine hypervisor. Carina is one such container infrastructure currently in beta at Rackspace. Tutorials for creating applications of varying types in various environments differ significantly. Throughout the process of discovering what actually works, we found the following process and commands so very useful, that we would like to provide them here.
 
 We developed in OSX, for which one can easily start by installing [Docker Toolbox] (https://docs.docker.com/mac/step_one/). Open a docker QuickStart shell. Create and activate a virtual environment for the project.
