@@ -92,7 +92,9 @@ docker port idb_lb 80
 ```
 
 When developing locally, it is sometimes advantageous to create a new vm to run a seperate instance of the application. This can be done with the folling command:
+```bash
 docker-machine create --driver virtualbox <machine_name>
+```
 
 Changing to the new vm (or switching to any vm at any time) is as easy as:
 ```bash
