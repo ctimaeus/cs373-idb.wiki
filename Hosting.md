@@ -3,7 +3,7 @@ Docker is an open-source tool for deployment of applications in container infras
 
 We developed in OSX, for which one can easily start by installing [Docker Toolbox] (https://docs.docker.com/mac/step_one/). Open a docker QuickStart shell. Create and activate a virtual environment for the project.
 
-This is the one and only point for which a developer needs to interact with Carina directly. Create a cluster, download it's access files, and unzip them into a directory in your project directory, and load the cluster environment variables with the following:
+This is the one and only point for which a developer must interact with Carina directly. Create a cluster, download it's access files, and unzip them into a directory in your project directory, and load the cluster environment variables with the following:
 ```bash
 source <cluster_directory>/docker.env
 ```
@@ -81,22 +81,26 @@ make docker-build && make docker-push
 docker port idb_lb 80
 ```
 
-Without further detailed explanation, we also found the following commands helpful:
+We also collected the following commands as a quick reference after repeatedly searching for their functionality. To list machines, containers, and images that currently exist, use the following:
 ```bash
 docker-machine ls   # list machines
 docker ps -a        # list containers
 docker images       # list images
 ```
 
+To remove a specific listed machine, container, or image, copy the name or id from the output of the above commands and use these as appropriate:
 ```bash
 docker-machine rm <machine_name>   # remove virtual machine
 docker rm <container_id>           # remove container
 docker rmi <image_name>            # remove image
 ```
 
+With a little bash magic, we can batch removal of old or exited images or containers:
 ```bash
 # remove dangling images
 docker rmi $(docker images -qf "dangling=true")
 # remove exited containers
 docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs docker rm   
 ```
+
+Full documentation of the Docker command line interface is also currently available [here](https://docs.docker.com/engine/reference/commandline/cli/).
