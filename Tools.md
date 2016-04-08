@@ -99,6 +99,13 @@ SQLAlchemy is most famous for its object-relational mapper (ORM), an optional co
 
 At the moment, nothing is getting loaded or placed in the database, because that's a Phase 2 part.
 
+
+## [Virtualenv](https://virtualenv.pypa.io/en/latest/)
+Virtualenv provides developers with isolated python environments. It allows the creation of a project without the use of global site packages. All packages required for the project must be installed inside of the environment.
+
+This greatly increases portability. A full list of required modules, complete with version information, can be created with ```pip freeze``` and, more importantly, piped into the file requirements.txt which holds this information by convention. In another environment, such as a server or Docker container, the exact packages required for the project can be installed with ```pip install -r requirements.txt```. Yay!
+
+
 ## [PostgreSQL](http://www.postgresql.org/)
 PostgreSQL is an open-source object relational database system. It strongly conforms to the ANSI-SQL 2008 standard, has full support for FROM queries, and allows read-only and serializable transactions. It also supports multiple schemata per database. It is very customizable, as it can run stored procedures in over a dozen programming languages.
 
