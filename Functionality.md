@@ -16,4 +16,5 @@ The HTTP request made to the search API returns a JSON object with a list of ing
 
 Our search contains four global arrays: drinks_or, drinks_and, items_and, and items_or. Each of these lists contain the data gathered from the response of the HTTP request. The drinks holds the cocktails information and the items hold the ingredients information. 
 
+To display the results, we decided to to show four tables. Two tables for ingredients, split between the OR and AND results. Two tables for cocktails, split between the OR and AND results. 
 
