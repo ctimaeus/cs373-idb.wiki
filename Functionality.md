@@ -12,6 +12,8 @@ Description from back end....
 
 For the front end, a search input box was added to the menu bar. This enables users of the website to search for cocktails, ingredients or even random word(s) from wherever they are in the website. Once a user enters a query in the search box and clicks submit, the Search Controller routes the user to the search page. In the Search Controller, a HTTP request is made to the /api/search with the query given in the header. This is where it gets a little complicated...
 
-The HTTP request made to the search API returns a JSON
+The HTTP request made to the search API returns a JSON object with a list of ingredients and a list of cocktails. Each of the ingredients and cocktails objects contains two lists. These lists correlate with the AND search for the query and the OR search. Both of these lists contain numbers, which are the ID's of the ingredients or the cocktails that contain the query term(s) somewhere in them. So then, each of those lists are iterated through and an HTTP request is made to gather all the data about the ingredient or cocktail. 
+
+Our search contains four global arrays: drinks_or, drinks_and, items_and, and items_or. Each of these lists contain the data gathered from the response of the HTTP request. The drinks holds the cocktails information and the items hold the ingredients information. 
 
 
