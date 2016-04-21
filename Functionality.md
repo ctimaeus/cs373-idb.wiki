@@ -10,6 +10,8 @@ Description from back end....
 
 #### Front-End
 
-For the front end, the search input box was added to the menu bar. This enables users of the website to be able to search for cocktails or ingredients or even a random word/words from wherever they are in the website.
+For the front end, a search input box was added to the menu bar. This enables users of the website to search for cocktails, ingredients or even random word(s) from wherever they are in the website. Once a user enters a query in the search box and clicks submit, the Search Controller routes the user to the search page. In the Search Controller, a HTTP request is made to the /api/search with the query given in the header. This is where it gets a little complicated...
+
+The HTTP request made to the search API returns a JSON
 
 
