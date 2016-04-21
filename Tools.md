@@ -48,6 +48,11 @@ Start Bootstrap has a plethora of bootstrap style templates for website programm
 ## [PlanitPoker](http://www.planitpoker.com/)
 We used PlanitPoker to vote on the user stories we created, assigning point values to the various jobs we needed to complete. 
 
+## [Flask-WhooshAlchemy](https://pypi.python.org/pypi/Flask-WhooshAlchemy)
+For our final phase in the project, we were tasked with creating a contextualized search feature for the tables. This Whoosh is a Flask extension that integrates the original Whoosh with the ORM of SQLAlchemy for use in Flask applications.
+
+## [SpeakerDeck](https://speakerdeck.com/)
+We used SpeakerDeck for our project presentation, as it allows easy sharing of PDF presentations online.
 
 ---
 
