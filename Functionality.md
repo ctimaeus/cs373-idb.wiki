@@ -4,6 +4,12 @@ On our Splash page, the links to the Cocktails table index and the Ingredients t
 
 ### Search
 
+#### Back-End
+
+Description from back end.... 
+
+#### Front-End
+
 For the front end, the search input box was added to the menu bar. This enables users of the website to be able to search for cocktails or ingredients or even a random word/words from wherever they are in the website.
 
 
