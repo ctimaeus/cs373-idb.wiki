@@ -45,6 +45,10 @@ W3Schools is a site with tutorials and aid for HTML/CSS, Javascript, and any oth
 ## [Start Bootstrap](http://startbootstrap.com/)
 Start Bootstrap has a plethora of bootstrap style templates for website programmers for free. Getting started from scratch is a tedious task, so finding free templates for attractive layouts online is helpful.
 
+## [PlanitPoker](http://www.planitpoker.com/)
+We used PlanitPoker to vote on the user stories we created, assigning point values to the various jobs we needed to complete. 
+
+
 ---
 
 # Front End
