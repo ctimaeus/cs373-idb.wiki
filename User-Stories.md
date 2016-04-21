@@ -6,9 +6,9 @@ We decided to make our user stories on [PlanITpoker](http://www.planitpoker.com/
 Without further ado, here are our user stories for the last phase of our project:
 
 ## User Story 1:
-```
-For each ingredient, allow the search bar to accept a multi word search for ingredients. The search should display AND results followed by OR results.
-```
+
+> For each ingredient, allow the search bar to accept a multi word search for ingredients. The search should display AND results followed by OR results.
+
 
 We have given this story an average estimation of 13 points.
 
