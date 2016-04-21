@@ -9,20 +9,17 @@ Without further ado, here are our user stories for the last phase of our project
 
 > For each ingredient, allow the search bar to accept a multi word search for ingredients. The search should display AND results followed by OR results.
 
-
 We have given this story an average estimation of 13 points.
 
 ## User Story 2:
-```
-For each cocktail, allow the search bar to accept a multi word search for cocktails. The search should display AND results followed by OR results.
-```
+
+> For each cocktail, allow the search bar to accept a multi word search for cocktails. The search should display AND results followed by OR results.
 
 We have given this story an average estimation of 8 points. This one is the same as the above except for cocktails instead of ingredients. We gave a lower score for this one because once we get the ingredients working, the cocktails should not take as much time or difficulty because we know how to implement it.
 
 ## User Story 3:
-```
-When a user does a search, the results must be in the form of a list of clickable links to either the cocktails and/or ingredients.
-```
+
+> When a user does a search, the results must be in the form of a list of clickable links to either the cocktails and/or ingredients.
 
 We have given this story an average estimation of 3 points.
 
